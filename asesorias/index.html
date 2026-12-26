@@ -1,255 +1,343 @@
 <!doctype html>
-<html lang="es">
-
+<html lang="es-MX">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description"
-        content="Asesorías presenciales de matemáticas en Querétaro. Secundaria, preparatoria, licenciatura e ingeniería. Programación en R.">
-    <title>Asesorías de Matemáticas | Carlos Martínez</title>
-    <style>
-        :root {
-            --ink: #123e50;
-            --teal: #087f83;
-            --mint: #c9f4de;
-            --sky: #e8f7ff
-        }
-
-        * {
-            box-sizing: border-box
-        }
-
-        body {
-            margin: 0;
-            font-family: system-ui, -apple-system, Arial, sans-serif;
-            color: var(--ink);
-            background: #fff
-        }
-
-        header {
-            background: linear-gradient(120deg, #d7f8e6, #e5f5ff 65%, #fff);
-            padding: 22px max(20px, calc((100vw - 1050px)/2));
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 15px;
-            flex-wrap: wrap
-        }
-
-        .brand {
-            font-weight: 800;
-            font-size: 1.05rem
-        }
-
-        a {
-            color: #076f79
-        }
-
-        nav a {
-            margin-left: 14px;
-            text-decoration: none;
-            font-weight: 600
-        }
-
-        main {
-            max-width: 1050px;
-            margin: auto;
-            padding: 20px
-        }
-
-        h1 {
-            font-size: clamp(2.5rem, 7vw, 5rem);
-            line-height: 1.05;
-            margin: 15px 0;
-            color: #086f83
-        }
-
-        h2 {
-            font-size: 1.8rem
-        }
-
-        .hero {
-            padding: 60px 0 55px;
-            background: radial-gradient(circle at 90% 10%, #d7f8e6, transparent 45%)
-        }
-
-        .eyebrow {
-            font-weight: 750;
-            color: #187b7e
-        }
-
-        .lead {
-            font-size: 1.2rem;
-            max-width: 670px;
-            line-height: 1.65
-        }
-
-        .btn {
-            display: inline-block;
-            background: #0b7778;
-            color: white;
-            text-decoration: none;
-            padding: 15px 24px;
-            border-radius: 999px;
-            font-weight: 750;
-            margin: 12px 12px 12px 0
-        }
-
-        .btn.alt {
-            background: #e4f8ed;
-            color: #145e63
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
-            gap: 16px
-        }
-
-        .tile {
-            background: #f3fbf9;
-            border: 1px solid #d2eae5;
-            padding: 24px;
-            border-radius: 20px;
-            line-height: 1.55
-        }
-
-        .tile h3 {
-            margin: 0 0 8px
-        }
-
-        .section {
-            padding: 40px 0
-        }
-
-        .notice {
-            background: #e9f7ff;
-            padding: 20px;
-            border-radius: 18px
-        }
-
-        footer {
-            background: #e1f6ec;
-            padding: 30px 20px;
-            text-align: center;
-            margin-top: 50px
-        }
-
-        small {
-            color: #53676c
-        }
-
-        ul {
-            line-height: 1.85
-        }
-
-        @media(max-width:500px) {
-            nav a {
-                margin-left: 0;
-                margin-right: 12px
-            }
-        }
-        .whatsapp-flotante {
-  position: fixed;
-  bottom: 24px;
-  right: 24px;
-  width: 60px;
-  height: 60px;
-  background: #25D366;
-  color: white;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 4px 14px rgba(0,0,0,0.25);
-  z-index: 9999;
-  transition: transform 0.2s ease;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Asesorías de matemáticas en línea para secundaria, bachillerato y universidad. Regularización y preparación matemática para exámenes de ingreso. Consulta paquetes y disponibilidad.">
+<!-- Versión de revisión 2.0: confirmar oferta, costos, política de cancelaciones y contacto antes de publicar. Noindex no es un control de privacidad. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b2a5b">
+<title>Asesorías de matemáticas en línea | Academia Analítica Aplicada</title>
+<meta property="og:title" content="Asesorías de matemáticas en línea | Academia Analítica Aplicada">
+<meta property="og:description" content="Regularización y preparación para el ingreso a secundaria, bachillerato y universidad. Consulta nuestros paquetes de asesorías virtuales.">
+<meta property="og:type" content="website">
+<style>
+:root{
+ --navy:#0b2a5b;--ink:#183153;--blue:#1768e8;--teal:#087f83;--green:#145b50;
+ --muted:#53677b;--line:#dbe7eb;--mist:#eff8f6;--white:#fff;--radius:22px;
+ --shadow:0 14px 36px rgba(11,42,91,.09);
 }
-
-.whatsapp-flotante:hover {
-  transform: scale(1.08);
-}
-
-@media (max-width: 600px) {
-  .whatsapp-flotante {
-    bottom: 18px;
-    right: 18px;
-  }
-}
-    </style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--white);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+a{color:inherit;text-underline-offset:3px}
+button,input,select{font:inherit}
+button,a,select{touch-action:manipulation}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #e9ab3b;outline-offset:3px}
+.wrap{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.nav{min-height:74px;display:flex;align-items:center;gap:24px;justify-content:space-between}
+.brand{text-decoration:none;color:var(--navy);display:flex;flex-direction:column;line-height:1.05;font-weight:800;letter-spacing:-.02em;font-size:1.35rem}
+.brand small{font-size:.7rem;letter-spacing:.12em;color:var(--teal);font-weight:750;margin-top:5px}
+.navlinks{display:flex;align-items:center;gap:26px}
+.navlinks a{font-size:.93rem;font-weight:650;text-decoration:none;white-space:nowrap}
+.navlinks a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--navy);border:1px solid var(--navy);color:white;font-weight:740;line-height:1.25;border-radius:10px;padding:14px 20px;text-decoration:none;cursor:pointer;min-height:48px}
+.btn:hover{background:#153d76}
+.btn.soft{background:#fff;color:var(--navy);border-color:#b9cddc}
+.btn.soft:hover{background:#f1f6fb}
+.btn.teal{background:var(--teal);border-color:var(--teal)}
+.btn.teal:hover{background:#096b6f}
+.small-btn{min-height:40px;padding:10px 14px;font-size:.9rem}
+.hero{padding:70px 0;background:linear-gradient(120deg,#f6fbff 0%,#f3fbf7 100%);border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.18fr .82fr;align-items:center;gap:48px}
+.eyebrow{font-size:.84rem;letter-spacing:.1em;font-weight:800;text-transform:uppercase;color:var(--teal);margin:0 0 15px}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(2.6rem,5.7vw,4.6rem);letter-spacing:-.055em;line-height:1.04;color:var(--navy);margin-bottom:21px}
+h1 span{color:var(--teal)}
+h2{font-size:clamp(1.8rem,3.1vw,2.55rem);line-height:1.13;color:var(--navy);letter-spacing:-.035em;margin-bottom:14px}
+h3{font-size:1.23rem;line-height:1.3;margin-bottom:9px;color:var(--navy)}
+.lead{font-size:1.19rem;color:var(--muted);max-width:660px;margin-bottom:24px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero-note{margin:18px 0 0;color:var(--muted);font-size:.93rem}
+.hero-card{background:var(--navy);padding:32px;border-radius:28px;color:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero-card:before{content:"";position:absolute;width:220px;height:220px;right:-120px;top:-120px;border-radius:50%;border:35px solid rgba(132,216,193,.14);pointer-events:none}
+.hero-card h2{color:#fff;font-size:1.9rem;letter-spacing:-.025em}
+.hero-card p{color:#c6dbe6}
+.hero-card .hero-levels{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:10px}
+.hero-levels a{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border:1px solid rgba(255,255,255,.24);border-radius:12px;text-decoration:none;background:rgba(255,255,255,.06);gap:12px;color:#fff}
+.hero-levels a:hover{background:rgba(255,255,255,.16)}
+.hero-levels span{font-size:.8rem;color:#c9e8e1;font-weight:600;text-align:right}
+.section{padding:64px 0}
+.section.alt{background:#f7fafb;border-block:1px solid var(--line)}
+.section-heading{max-width:760px;margin-bottom:26px}
+.section-heading p{color:var(--muted);margin-bottom:0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{border:1px solid var(--line);border-radius:var(--radius);padding:25px;background:#fff;display:flex;flex-direction:column;box-shadow:0 6px 20px rgba(11,42,91,.035)}
+.card p{color:var(--muted);margin-bottom:14px}
+.card ul{padding:0 0 0 20px;margin:0 0 23px;line-height:1.55;color:var(--ink)}
+.card li+li{margin-top:6px}
+.card .btn{margin-top:auto;align-self:flex-start}
+.card .tag{color:var(--teal);font-size:.86rem;font-weight:720;letter-spacing:.015em;margin-bottom:12px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.step{border-top:3px solid var(--teal);padding:19px 0 0}
+.step p{color:var(--muted);margin-bottom:0}
+.callout{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;background:var(--mist);border:1px solid #cbe4dd;border-radius:26px;padding:34px}
+.callout h2{margin-bottom:12px}
+.callout p{color:var(--muted);margin:0}
+.callout ul{margin:0;padding-left:22px}
+.callout li+li{margin-top:8px}
+.form-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:42px;align-items:start}
+.formbox{padding:27px;background:white;border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.formbox form{display:grid;gap:15px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field label{font-size:.95rem;font-weight:700}
+select{appearance:auto;width:100%;background:white;border:1px solid #b5c8d7;border-radius:9px;padding:13px 12px;color:var(--ink);min-height:48px}
+.formbox p{margin:0 0 16px;color:var(--muted)}
+.formbox .btn{width:100%;margin-top:5px}
+.form-note{font-size:.86rem;color:var(--muted);margin:0!important}
+#form-status{font-size:.87rem;color:var(--green);font-weight:650;margin:0!important;min-height:1em}
+.faq{max-width:850px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:700;color:var(--navy)}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{background:#0b2a5b;color:#d4e1ef;padding:36px 0}
+.foot{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
+.foot strong{color:#fff;display:block;font-size:1.05rem}
+.foot a{color:#fff}
+.foot p{margin:5px 0 0;max-width:590px;font-size:.9rem}
+.footlinks{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem}
+@media(max-width:900px){.hero-grid,.form-grid{grid-template-columns:1fr;gap:30px}.hero{padding:48px 0}.navlinks{gap:15px}.navlinks .hide-tablet{display:none}.cards{gap:12px}.card{padding:20px}}
+@media(max-width:680px){.wrap{width:calc(100% - 32px)}.nav{min-height:67px;gap:8px}.brand{font-size:1rem}.brand small{font-size:.57rem}.navlinks a:not(.btn){display:none}.navlinks .btn{font-size:.82rem;min-height:40px;padding:10px 12px}h1{font-size:clamp(2.35rem,11vw,3.5rem)}.hero{padding:36px 0}.hero-card{padding:23px}.section{padding:43px 0}.cards,.steps,.callout{grid-template-columns:1fr;gap:16px}.card,.callout,.formbox{padding:22px}.lead{font-size:1.06rem}.actions .btn{width:100%}.form-grid{gap:18px}.hero-levels span{font-size:.74rem}.footlinks{flex-direction:column;gap:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Acceso directo persistente, distinto del formulario. */
+.whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:20;display:inline-flex;align-items:center;gap:10px;padding:14px 20px 14px 15px;background:#147d49;border:1px solid #187642;border-radius:999px;box-shadow:0 8px 27px rgba(14,74,47,.24);color:white;font-weight:750;text-decoration:none;min-height:56px}
+.whatsapp-float:hover{background:#10633b}
+.whatsapp-symbol{font-family:Arial,sans-serif;display:grid;place-items:center;flex:none;width:29px;height:29px;border:2px solid white;border-radius:50%;font-size:18px;line-height:1}
+.whatsapp-float:focus-visible{outline:3px solid #e9ab3b;outline-offset:4px}
+.registration-box{background:var(--mist);border:1px solid #cbe4dd;border-radius:22px;padding:28px;margin-bottom:34px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.registration-box h2{font-size:1.7rem;margin-bottom:8px}.registration-box p{margin:0;color:var(--muted)}.registration-box .btn{white-space:nowrap}
+footer{padding-bottom:100px}
+@media(max-width:680px){.whatsapp-float{bottom:calc(14px + env(safe-area-inset-bottom));right:14px;min-height:52px;padding:11px 16px 11px 12px;font-size:.94rem}.registration-box{grid-template-columns:1fr;padding:22px}.registration-box .btn{width:100%}footer{padding-bottom:104px}}
+[hidden]{display:none!important}
+</style>
 </head>
-
 <body>
-    <header>
-        <div class="brand">Carlos Martínez <span style="color:#288b7e">· Academia Analítica Aplicada</span></div>
-        <nav><a href="#materias">Materias</a><a href="#experiencia">Docente</a><a href="#contacto">Contacto</a></nav>
-    </header>
-    <main>
-        <section class="hero">
-            <div class="eyebrow">ASESORÍAS PRESENCIALES · QUERÉTARO</div>
-            <h1>Asesorías de<br>Matemáticas</h1>
-            <p class="lead"><strong>Aprende, comprende y mejora tus resultados.</strong><br>Atención personalizada para
-                secundaria, preparatoria, licenciatura e ingeniería. Regularización, preparación de exámenes y apoyo
-                académico.</p>
-        </section>
-        <section id="materias" class="section">
-            <h2>¿En qué podemos ayudarte?</h2>
-            <div class="grid">
-                <div class="tile">
-                    <h3>Matemáticas escolares</h3>Álgebra, geometría, trigonometría, precálculo y regularización.
-                </div>
-                <div class="tile">
-                    <h3>Cálculo y álgebra universitaria</h3>Cálculo diferencial e integral, álgebra lineal y ecuaciones
-                    diferenciales.
-                </div>
-                <div class="tile">
-                    <h3>Probabilidad y métodos</h3>Probabilidad, estadística y métodos numéricos para licenciatura e
-                    ingeniería.
-                </div>
-                <div class="tile">
-                    <h3>Programación en R</h3>Fundamentos de R, análisis de datos, visualización y estadística aplicada.
-                </div>
-            </div>
-        </section>
-        <section id="experiencia" class="section">
-            <h2>Aprende con Carlos Martínez</h2>
-            <p class="lead">Matemático Aplicado con Maestría en Ciencias Matemáticas por la UNAM y amplia experiencia
-                docente. Explicaciones paso a paso, resolución razonada de problemas y atención adaptada al nivel del
-                estudiante.</p>
-            <div class="notice"><strong>¿También te interesan cursos completos?</strong>
-                <p>Conoce los programas de R, Python, Excel, Power BI y análisis de datos de Analítica Aplicada MX.</p>
-                <a class="btn alt" href="https://analiticaaplicada.mx/#cursos" target="_blank" rel="noopener">Ver cursos
-                    en Analítica Aplicada</a><a class="btn alt"
-                    href="https://academia.analiticaaplicada.mx/carlos-martinez/" target="_blank" rel="noopener">Mi
-                    página en Academia</a>
-            </div>
-        </section>
-        <section id="contacto" class="section">
-            <h2>Agenda tu asesoría</h2>
-            <p class="lead">Cuéntame qué materia necesitas, tu nivel académico y el tema que te gustaría trabajar.</p><a
-                class="btn"
-                href="https://wa.me/524423210333?text=Hola%2C%20soy%20estudiante%20de%20____%20y%20necesito%20asesor%C3%ADa%20en%20____.%20%C2%BFQu%C3%A9%20horarios%20tiene%20disponibles%3F"
-                target="_blank" rel="noopener">WhatsApp: 442 321 0333</a>
-            <p><small>Asesorías presenciales en Querétaro. Domicilio compartido únicamente al confirmar la cita.</small>
-            </p>
-        </section>
-    </main>
-    <footer>© Carlos Martínez · Academia Analítica Aplicada<br><small>Asesorías de matemáticas y programación en
-            R</small></footer>
-    <a
-  href="https://wa.me/524423210333?text=Hola%2C%20me%20interesa%20recibir%20informaci%C3%B3n%20sobre%20las%20asesor%C3%ADas%20de%20matem%C3%A1ticas."
-  class="whatsapp-flotante"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Solicitar asesoría por WhatsApp"
->
-  <svg viewBox="0 0 32 32"
-       width="32" height="32"
-       fill="currentColor"
-       aria-hidden="true">
-    <path d="M16 .8A15.1 15.1 0 0 0 3 23.6L.8 31.2l7.8-2A15.2 15.2 0 1 0 16 .8zm0 27.6a12.4 12.4 0 0 1-6.3-1.7l-.5-.3-4.6 1.2 1.2-4.5-.3-.5A12.5 12.5 0 1 1 16 28.4zm6.9-9.3c-.4-.2-2.2-1.1-2.5-1.2-.3-.1-.6-.2-.8.2-.2.4-.9 1.2-1.1 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7.4-.6c.1-.2 0-.5 0-.7l-1.1-2.7c-.3-.7-.6-.6-.8-.6h-.7c-.3 0-.7.1-1 .5s-1.3 1.3-1.3 3.1 1.4 3.6c1.4 3.1 3.2 4.3 3.6 4.6.4.3 3.2 2 6.1 2.8.9.3 1.7.3 2.3.2.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.3-.3-.7-.5z"/>
-  </svg>
-</a>
-</body>
+<header>
+<div class="wrap nav">
+<a class="brand" href="https://academia.analiticaaplicada.mx/" aria-label="Inicio de Academia Analítica Aplicada">ACADEMIA<small>DE ANALÍTICA APLICADA</small></a>
+<nav class="navlinks" aria-label="Navegación principal">
+<a href="#regularizacion" class="hide-tablet">Regularización</a><a href="#admision">Admisión</a><a href="#paquetes" class="hide-tablet">Paquetes</a><a href="#metodo">Metodología</a><a href="#interes" class="btn small-btn">Consultar disponibilidad</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="hero" id="inicio">
+<div class="wrap hero-grid">
+<div>
+<p class="eyebrow">Asesorías virtuales · Lanzamiento 2027</p>
+<h1>Domina las matemáticas <span>desde donde estés.</span></h1>
+<p class="lead">Refuerza tus conocimientos, resuelve tus dudas y prepárate para tu siguiente examen con asesorías de matemáticas en línea, individuales o en grupos reducidos.</p>
+<div class="actions"><a class="btn teal" href="#registro">Registrarme</a><a class="btn soft" href="#interes">Consultar disponibilidad</a><a class="btn soft" href="#oferta">Explorar programas</a></div>
+<p class="hero-note">Modalidad 100% en línea. Atención desde Querétaro, sin necesidad de trasladarte. Horarios y tarifas por confirmar antes de contratar.</p>
+</div>
+<aside class="hero-card" aria-label="Explorar por nivel">
+<h2>Encuentra tu programa</h2>
+<p>Elige tu nivel educativo para conocer las opciones de asesorías y preparación de ingreso.</p>
+<ul class="hero-levels">
+<li><a href="#oferta" data-level="secundaria">Secundaria <span>Explorar opciones</span></a></li>
+<li><a href="#oferta" data-level="media-superior">Media superior <span>Explorar opciones</span></a></li>
+<li><a href="#oferta" data-level="superior">Educación superior <span>Explorar opciones</span></a></li>
+</ul>
+</aside>
+</div>
+</section>
 
+<section id="oferta" class="section">
+<div class="wrap">
+<div id="regularizacion" class="section-heading">
+<p class="eyebrow">Regularización académica</p>
+<h2>Asesorías y acompañamiento</h2>
+<p>Elige asesorías individuales o un programa grupal por nivel. Trabajaremos con objetivos de aprendizaje, ejercicios y seguimiento. Consulta las duraciones, horarios y tarifas disponibles.</p>
+</div>
+<div class="cards">
+<article class="card"><div class="tag">Secundaria</div><h3>Construye bases sólidas</h3><p>Comprende las matemáticas desde sus fundamentos.</p><ul><li>Aritmética y fracciones</li><li>Álgebra y ecuaciones</li><li>Geometría y resolución de problemas</li></ul><a class="btn soft" href="#interes" data-level="secundaria" data-program="regularizacion">Me interesa</a></article>
+<article class="card"><div class="tag">Media superior</div><h3>Refuerza tus conocimientos</h3><p>Avanza con confianza hacia el siguiente nivel.</p><ul><li>Álgebra y trigonometría</li><li>Geometría analítica y precálculo</li><li>Probabilidad y cálculo</li></ul><a class="btn soft" href="#interes" data-level="media-superior" data-program="regularizacion">Me interesa</a></article>
+<article class="card"><div class="tag">Educación superior</div><h3>Domina las matemáticas universitarias</h3><p>Atención especializada para ciencias e ingeniería.</p><ul><li>Cálculo diferencial e integral</li><li>Álgebra lineal y ecuaciones diferenciales</li><li>Métodos numéricos, probabilidad y estadística</li></ul><a class="btn soft" href="#interes" data-level="superior" data-program="regularizacion">Me interesa</a></article>
+</div>
+</div>
+</section>
+
+<section class="section alt" id="admision">
+<div class="wrap">
+<div class="section-heading">
+<p class="eyebrow">Preparación de ingreso</p><h2>El siguiente paso empieza aquí</h2><p>Preparación en matemáticas y razonamiento matemático, en línea, adaptada al nivel de ingreso y a la convocatoria. No incluye automáticamente todas las materias del examen.</p>
+</div>
+<div class="cards">
+<article class="card"><div class="tag">Ingreso a secundaria</div><h3>Prepárate para la transición</h3><p>Refuerzo de aritmética, comprensión de problemas, geometría y razonamiento.</p><a class="btn" href="#interes" data-program="admision" data-level="secundaria">Solicitar información</a></article>
+<article class="card"><div class="tag">Ingreso a media superior</div><h3>Prepárate para el bachillerato</h3><p>Fundamentos de álgebra y razonamiento matemático, con práctica guiada para la evaluación de ingreso.</p><a class="btn" href="#interes" data-program="admision" data-level="media-superior">Solicitar información</a></article>
+<article class="card"><div class="tag">Ingreso a educación superior</div><h3>Prepárate para la universidad</h3><p>Matemáticas y pensamiento analítico enfocados en la convocatoria de la institución que te interesa.</p><a class="btn" href="#interes" data-program="admision" data-level="superior">Solicitar información</a></article>
+</div>
+</div>
+</section>
+
+<section class="section" id="paquetes">
+<div class="wrap">
+<div class="section-heading"><h2>Elige cómo aprender</h2><p>Propuesta de paquetes para que puedas consultar la opción más adecuada. La duración y el precio definitivo se confirmarán por WhatsApp antes de contratar.</p></div>
+<div class="cards">
+<article class="card"><div class="tag">Atención personalizada</div><h3>Asesorías individuales</h3><p>Resuelve dificultades específicas y trabaja a tu propio ritmo.</p><ul><li>Sesión individual de una hora</li><li>Paquetes de 4, 8, 12 o 20 horas</li><li>Objetivos acordados según tu necesidad</li></ul><a class="btn soft" href="#interes" data-program="regularizacion" data-format="individual">Consultar paquete</a></article>
+<article class="card"><div class="tag">Regularización continua</div><h3>Grupos reducidos</h3><p>Estudia con compañeros de nivel y objetivos similares.</p><ul><li>Programas de 8, 12, 16 o 24 horas al mes</li><li>Grupos sujetos a cupo mínimo y horario</li><li>Práctica y acompañamiento</li></ul><a class="btn soft" href="#interes" data-program="regularizacion" data-format="grupal">Consultar grupo</a></article>
+<article class="card"><div class="tag">Preparación matemática</div><h3>Cursos de admisión</h3><p>Practica con problemas y evaluaciones orientados al ingreso.</p><ul><li>Opciones de 16, 32, 60 o 100 horas</li><li>Alcance según la convocatoria</li><li>Fechas y grupos por confirmar</li></ul><a class="btn soft" href="#interes" data-program="admision">Consultar curso</a></article>
+</div>
+</div>
+</section>
+
+<section class="section alt" id="metodo">
+<div class="wrap">
+<div class="section-heading"><h2>Una metodología centrada en aprender</h2><p>El diseño académico propone integrar diagnóstico, práctica y retroalimentación en cada etapa.</p></div>
+<div class="steps">
+<div class="step"><h3>Diagnóstico inicial</h3><p>Identificar tus necesidades y establecer objetivos adecuados a tu nivel.</p></div>
+<div class="step"><h3>Práctica guiada</h3><p>Trabajar problemas, conceptos y ejercicios con explicaciones paso a paso.</p></div>
+<div class="step"><h3>Seguimiento y evaluación</h3><p>Observar avances y ajustar el plan de trabajo con retroalimentación.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="fundadores">
+<div class="wrap callout">
+<div><p class="eyebrow">Generación Fundadora</p><h2>Forma parte de nuestra primera generación</h2><p>Solicita información sobre las asesorías virtuales y las condiciones de lanzamiento conforme se confirmen.</p></div>
+<ul><li>Opciones de regularización y preparación para ingreso.</li><li>Horarios, grupos y fechas de inicio sujetos a confirmación.</li><li>Información de precios y fechas antes de cualquier pago.</li><li>El registro de interés no reserva un lugar ni genera una obligación de pago.</li></ul>
+</div>
+</section>
+
+<section class="section">
+<div class="wrap" id="registro">
+<div class="registration-box">
+<div><h2>Registra tu interés</h2><p>Comparte tus necesidades académicas y datos de contacto para que podamos enviarte información sobre horarios, paquetes y disponibilidad. No es una inscripción ni implica un pago.</p><p id="registration-pending" style="margin-top:10px">El formulario de registro se habilitará próximamente. Por ahora, el botón te dirige a la sección de contacto por WhatsApp.</p></div>
+<a id="registration-link" class="btn teal" href="#interes" aria-describedby="registration-pending">Registrarme</a>
+</div>
+</div>
+<div class="wrap form-grid" id="interes">
+<div><p class="eyebrow">Información y disponibilidad</p><h2>Cuéntanos qué necesitas</h2><p class="lead">Selecciona el nivel y tipo de asesoría que te interesa. Prepararemos un mensaje para solicitar disponibilidad y una cotización por WhatsApp.</p><p><strong>Mtro. Carlos Martínez</strong><br>Matemático Aplicado · Maestría en Ciencias Matemáticas, UNAM.</p><p>WhatsApp: <a href="https://wa.me/524423210333" target="_blank" rel="noopener noreferrer">442 321 0333</a></p></div>
+<div class="formbox">
+<p>Selecciona las opciones que mejor describen tu interés.</p>
+<form id="interest-form" autocomplete="off">
+<div class="field"><label for="program">¿Qué buscas?</label><select id="program" name="program" required><option value="">Selecciona un programa</option><option value="regularizacion">Regularización y asesorías</option><option value="admision">Preparación de examen de ingreso</option><option value="ambos">Me interesan ambas opciones</option></select></div>
+<div class="field"><label for="level">Nivel educativo o nivel al que deseas ingresar</label><select id="level" name="level" required><option value="">Selecciona un nivel</option><option value="secundaria">Secundaria</option><option value="media-superior">Media superior</option><option value="superior">Educación superior</option></select></div>
+<div class="field"><label for="format">Formato de interés</label><select id="format" name="format" required><option value="">Selecciona un formato</option><option value="individual">Asesoría individual</option><option value="grupal">Grupo de regularización</option><option value="curso">Curso de admisión</option><option value="orientacion">Necesito orientación</option></select></div>
+<div class="field"><label for="package">Paquete o duración</label><select id="package" name="package"><option value="">Por definir</option></select></div>
+<p class="form-note"><strong>Modalidad:</strong> en línea. La consulta no es una reserva ni un pago.</p>
+<button class="btn teal" type="submit">Consultar por WhatsApp</button>
+<p id="form-status" role="status" aria-live="polite"></p>
+<p class="form-note">No almacenamos información desde esta página ni enviamos mensajes automáticamente. Al continuar, revisa el mensaje en WhatsApp y envíalo si deseas. Si eres menor de edad, solicita apoyo a tu madre, padre o tutor.</p>
+</form>
+<noscript><p>Para solicitar información sin JavaScript, usa nuestro <a href="https://wa.me/524423210333?text=Hola%2C%20me%20interesan%20las%20asesor%C3%ADas%20virtuales%20de%20Academia%20Anal%C3%ADtica%20Aplicada.">WhatsApp</a>.</p></noscript>
+</div>
+</div>
+</section>
+
+<section class="section alt" id="preguntas">
+<div class="wrap faq">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Cuándo comienzan los programas?</summary><p>La organización de horarios y grupos para el lanzamiento 2027 está en preparación. Escríbenos para conocer disponibilidad.</p></details>
+<details><summary>¿Cómo son las asesorías virtuales?</summary><p>Las sesiones se plantean en línea, con explicación y práctica guiada. Confirmaremos la herramienta de videollamada, los materiales y el horario contigo antes de contratar.</p></details>
+<details><summary>¿Cuánto cuestan los cursos y asesorías?</summary><p>Los precios dependen del nivel, formato y número de horas. Solicita una cotización; confirmaremos el importe total, la vigencia y las condiciones antes de cualquier pago.</p></details>
+<details><summary>¿Consultar información me obliga a pagar?</summary><p>No. La consulta de disponibilidad es gratuita, no reserva un lugar ni implica una obligación de pago.</p></details>
+<details><summary>¿Se garantiza el ingreso a una escuela o universidad?</summary><p>No. La preparación busca fortalecer conocimientos y habilidades; el resultado depende de la evaluación y de las reglas de admisión de cada institución.</p></details>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap foot">
+<div><strong>Academia de Analítica Aplicada</strong><p>Formación matemática en línea · Querétaro, México. Propuesta de lanzamiento sujeta a confirmación de horarios, tarifas y condiciones.</p></div>
+<div class="footlinks"><a href="https://analiticaaplicada.mx/">Analítica Aplicada</a><a href="https://academia.analiticaaplicada.mx/asesorias/">Asesorías actuales</a><a href="https://academia.analiticaaplicada.mx/carlos-martinez/">Perfil académico</a></div>
+</div>
+</footer>
+<a id="whatsapp-float" class="whatsapp-float" href="https://wa.me/524423210333?text=Hola%2C%20me%20interesan%20las%20asesor%C3%ADas%20virtuales%202027%20de%20Academia%20Anal%C3%ADtica%20Aplicada.%20%C2%BFMe%20pueden%20compartir%20informaci%C3%B3n%20y%20disponibilidad%3F" target="_blank" rel="noopener noreferrer" aria-label="Abrir conversación en WhatsApp con Academia Analítica Aplicada"><span class="whatsapp-symbol" aria-hidden="true">☎</span><span>WhatsApp</span></a>
+<script>
+(function(){
+'use strict';
+// Ejemplo para flyers: ?programa=regularizacion&nivel=superior&formato=individual&utm_source=instagram&utm_medium=social&utm_campaign=virtual-2027#interes
+const form=document.getElementById('interest-form');
+const program=document.getElementById('program');
+const level=document.getElementById('level');
+const format=document.getElementById('format');
+const pack=document.getElementById('package');
+const labels={
+ program:{regularizacion:'Regularización y asesorías',admision:'Preparación matemática de examen de ingreso',ambos:'Ambas opciones'},
+ level:{secundaria:'Secundaria','media-superior':'Media superior',superior:'Educación superior'},
+ format:{individual:'Asesoría individual',grupal:'Grupo de regularización',curso:'Curso de admisión',orientacion:'Necesito orientación'}
+};
+const packages={
+ individual:['Sesión de 1 h','Esencial · 4 h','Avance · 8 h','Intensivo · 12 h','Integral · 20 h'],
+ grupal:['Esencial · 8 h/mes','Avance · 12 h/mes','Intensivo · 16 h/mes','Integral · 24 h/mes'],
+ curso:['Exprés · 16 h','Intensivo · 32 h','Completo · 60 h','Premium · 100 h'],
+ orientacion:[]
+};
+const params=new URLSearchParams(location.search);
+// Enlace público de respuesta, no el de edición. Sustituir cuando se publique el Google Form.
+const GOOGLE_FORMS_URL = '';
+const registerLink=document.getElementById('registration-link');
+if(/^https:\/\/(?:forms\.gle\/[A-Za-z0-9_-]+|docs\.google\.com\/forms\/d\/(?:e\/)?[A-Za-z0-9_-]+\/viewform)(?:[?#].*)?$/.test(GOOGLE_FORMS_URL)){
+ registerLink.href=GOOGLE_FORMS_URL;
+ registerLink.target='_blank';
+ registerLink.rel='noopener noreferrer';
+ registerLink.removeAttribute('aria-describedby');
+ document.getElementById('registration-pending').hidden=true;
+}
+const allowed=(key,value)=>Object.prototype.hasOwnProperty.call(labels[key],value);
+const apply=(field,key,value)=>{if(allowed(key,value))field.value=value;};
+function updateFormats(){
+ const allowedFormats=program.value==='regularizacion'?['individual','grupal','orientacion']:program.value==='admision'?['curso','orientacion']:Object.keys(labels.format);
+ const previous=format.value;
+ format.replaceChildren(new Option('Selecciona un formato',''));
+ allowedFormats.forEach(v=>format.append(new Option(labels.format[v],v)));
+ if(allowedFormats.includes(previous))format.value=previous;
+ else if(program.value==='admision')format.value='curso';
+ updatePackages();
+}
+function updatePackages(){
+ const previous=pack.value;
+ pack.replaceChildren(new Option('Por definir',''));
+ (packages[format.value]||[]).forEach(p=>pack.append(new Option(p,p)));
+ if([...pack.options].some(o=>o.value===previous))pack.value=previous;
+}
+function applyFormat(value){
+ if([...format.options].some(o=>o.value===value))format.value=value;
+ updatePackages();
+}
+apply(program,'program',params.get('programa'));
+apply(level,'level',params.get('nivel'));
+updateFormats();
+applyFormat(params.get('formato'));
+program.addEventListener('change',updateFormats);
+format.addEventListener('change',updatePackages);
+document.querySelectorAll('[data-level],[data-program],[data-format]').forEach(link=>link.addEventListener('click',function(){
+ apply(program,'program',link.dataset.program); apply(level,'level',link.dataset.level);
+ updateFormats();
+ if(link.dataset.format)applyFormat(link.dataset.format);
+}));
+function sourceTag(key){
+ const value=params.get(key)||'';
+ return /^[a-zA-Z0-9_-]{1,60}$/.test(value)?value:'';
+}
+const floatingCampaign=['utm_source','utm_medium','utm_campaign','utm_content'].map(sourceTag).filter(Boolean);
+if(floatingCampaign.length){
+ const floating=document.getElementById('whatsapp-float');
+ const floatingUrl=new URL(floating.href);
+ const originalMessage=floatingUrl.searchParams.get('text')||'';
+ floatingUrl.searchParams.set('text',originalMessage+'\nReferencia de campaña: '+floatingCampaign.join(' / '));
+ floating.href=floatingUrl.href;
+}
+form.addEventListener('submit',function(event){
+ event.preventDefault();
+ if(!form.reportValidity())return;
+ if(!allowed('program',program.value)||!allowed('level',level.value)||!allowed('format',format.value))return;
+ const ref=['utm_source','utm_medium','utm_campaign','utm_content'].map(sourceTag).filter(Boolean);
+ const message=[
+  'Hola, me interesa recibir información de las asesorías virtuales 2027 de Academia Analítica Aplicada.',
+  'Programa: '+labels.program[program.value],
+  'Nivel: '+labels.level[level.value],
+  'Formato: '+labels.format[format.value],
+  'Paquete: '+(pack.value||'Por definir'),
+  'Modalidad: En línea',
+  '¿Me pueden compartir disponibilidad, precio y condiciones?',
+  ref.length?'Referencia de campaña: '+ref.join(' / '):''
+ ].filter(Boolean).join('\n');
+ document.getElementById('form-status').textContent='Se abrirá WhatsApp con tu mensaje preparado. Revísalo antes de enviarlo.';
+ window.location.assign('https://wa.me/524423210333?text='+encodeURIComponent(message));
+});
+})();
+</script>
+</body>
 </html>
